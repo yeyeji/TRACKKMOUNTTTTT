@@ -1,0 +1,30 @@
+{
+  "version": 7,
+  "backups": [
+    {
+      "name": "UPDATE",
+      "messages": [
+        {
+          "data": {
+            "content": "Dear MarV User, For Your Information:",
+            "embeds": [
+              {
+                "description": "**<:working:1250622551705522336> : WORKING/UPDATED\n<:down:1250622477370003487> : DOWN/ERROR\n<:notworking:1250622397871165470> : NOT WORK/NEED AN UPDATE\n**\n**<a:arrowright:1250615479748526181> V••• Premium Fish it <:working:1250622551705522336> \n<a:arrowright:1250615479748526181> V••• Violence District <:working:1250622551705522336> \n<a:arrowright:1250615479748526181> S** Prem Fish <:working:1250622551705522336> \n<a:arrowright:1250615479748526181> G* Prem Fish it <:working:1250622551705522336>\n<a:arrowright:1250615479748526181> Violance District <:working:1250622551705522336>\n<a:arrowright:1250615479748526181> IndoHangout Auto Fish <:notworking:1250622397871165470>\n<a:arrowright:1250615479748526181> Fish it X5 <:working:1250622551705522336>\n<a:arrowright:1250615479748526181>  Fyy Fish it Prem <:working:1250622551705522336>       \n<a:arrowright:1250615479748526181> Warpah Rusuh  <:down:1250622477370003487>\n<a:arrowright:1250615479748526181>   Haku Auto Walk <:down:1250622477370003487>\n<a:arrowright:1250615479748526181> Fyy Exploit Auto Walk  <:working:1250622551705522336>   \n<a:arrowright:1250615479748526181> WataX Auto Walk   <:working:1250622551705522336>   \n<a:arrowright:1250615479748526181> Tarzzz Auto Walk <:working:1250622551705522336>\n<a:arrowright:1250615479748526181> David Auto Walk         <:working:1250622551705522336>      \n  \n     <@&1441374697395716218>",
+                "color": null
+              }
+            ],
+            "username": "MarvBot",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1448416714663395339/1448416743386255471/image.png?ex=693b2eb5&is=6939dd35&hm=24d3184e3cc486f296c631a9c9b72ffd147212984369c2315bb79f5a47f75ab6&",
+            "attachments": []
+          },
+          "reference": ""
+        }
+      ],
+      "targets": [
+        {
+          "url": "https://discord.com/api/webhooks/1448434088548503574/12admV2scKvi7MvwDcH4vpUvmFhHbkaNcGrOQkMGUJRHnAL0Mj35Oc8rOZbkwI9ljFuf"
+        }
+      ]
+    }
+  ]
+}
